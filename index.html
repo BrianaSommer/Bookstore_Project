@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FarAway Findings</title>
+  <!--CSS Style Sheet-->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>FarAway Findings</h1>
+    <h4>Where Every Book is a New Beginning</h4>
+<!--Entry Form-->
+  <div class="container">
+    <h2>Add a book to the store</h2>
+    <form id="bookForm">
+      <input type="text" id="title" placeholder="Title" required />
+      <input type="text" id="author" placeholder="Author" required />
+      <input type="text" id="publisher" placeholder="Publisher" required />
+<!--Add Book Button-->
+      <button type="submit">Add Book</button>
+    </form>
+<!--Table for Book Entry-->
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+          <th>Publisher</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="bookList">
+        <!-- Books appear here -->
+      </tbody>
+    </table>
+  </div>
+  <button type="button" id="toggle-color">Dark Mode</button>
+<!--JavaScript Style Sheet-->
+  <script src="script.js"></script>
+
+</body>
+</html>
